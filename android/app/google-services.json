@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "696094095719",
+    "project_id": "full-send-sports-ai-ad087",
+    "storage_bucket": "full-send-sports-ai-ad087.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696094095719:android:64525883a877f8a743d7c2",
+        "android_client_info": {
+          "package_name": "com.jsulima.sports"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIL81gxa-XBOEMVHTYIRJZSl_07Vx4XKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
